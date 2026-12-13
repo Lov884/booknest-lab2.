@@ -35,7 +35,7 @@ function BookDetailsPage() {
   return (
     <div>
       <div className="detail">
-        <BookCover id={book.id} title={book.title} author={book.author} />
+        <BookCover id={book.id} title={book.title} author={book.author} genre={book.genre} />
         <div className="detail-info">
           <h2>{book.title}</h2>
           <p>{book.author} · {book.year}</p>

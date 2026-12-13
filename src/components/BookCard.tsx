@@ -10,7 +10,7 @@ function BookCard({ book }: BookCardProps) {
   return (
     <li className="book-card">
       <Link to={`/books/${book.id}`} tabIndex={-1} aria-hidden="true">
-        <BookCover id={book.id} title={book.title} author={book.author} />
+        <BookCover id={book.id} title={book.title} author={book.author} genre={book.genre} />
       </Link>
       <h3>
         <Link to={`/books/${book.id}`}>{book.title}</Link>

@@ -247,3 +247,13 @@ textarea:focus-visible {
 
 .form-message { font-weight: 600; font-size: 0.9rem; }
 .form-message.error { color: var(--danger); }
+/* ---------- Real cover images ---------- */
+.cover { position: relative; overflow: hidden; }
+
+.cover-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}  
